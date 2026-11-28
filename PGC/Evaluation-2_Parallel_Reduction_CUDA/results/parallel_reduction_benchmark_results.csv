@@ -1,0 +1,12 @@
+section,method,block_size,time_ms,bandwidth_GB_s,speedup,final_sum,relative_error,match
+main_benchmark,CPU (ref),256,7.741,8.67,1.0,8386194.4386,,Reference
+main_benchmark,GPU naive,256,0.3603,186.25,21.48,8386194.5,7.32e-09,YES
+main_benchmark,GPU optimised,256,0.1723,389.49,44.93,8386194.5,7.32e-09,YES
+block_size_experiment,GPU naive,128,0.3479,192.89,,,,
+block_size_experiment,GPU optimised,128,0.1724,389.33,,,,
+block_size_experiment,GPU naive,256,0.381,176.12,,,,
+block_size_experiment,GPU optimised,256,0.1835,365.66,,,,
+block_size_experiment,GPU naive,512,0.427,157.16,,,,
+block_size_experiment,GPU optimised,512,0.1713,391.78,,,,
+block_size_experiment,GPU naive,1024,0.7135,94.06,,,,
+block_size_experiment,GPU optimised,1024,0.2544,263.77,,,,
