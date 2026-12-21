@@ -1,0 +1,4 @@
+Welcome to Terraform!
+Infrastructure as Code is powerful.
+Modified using Terraform.
+Experiment completed successfully.

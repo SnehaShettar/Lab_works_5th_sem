@@ -1,0 +1,7 @@
+stage,resources_added,resources_changed,resources_destroyed,observation
+initial_plan,1,0,0,Plan predicts creation
+initial_apply,1,0,0,student.txt created and listed in Terraform state
+modified_plan,1,0,1,Content change forces replacement
+modified_apply,1,0,1,Updated file created
+no_change_plan,0,0,0,Configuration and actual resource matched
+destroy,0,0,1,Managed file removed and final state list empty

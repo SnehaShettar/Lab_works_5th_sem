@@ -1,0 +1,3 @@
+container,initial_id_prefix,final_id_prefix,initial_host_port,final_host_port,observation
+terraform-nginx,0af63a7289dc,00644adf9cb5,8080,18080,Replaced
+terraform-python,d4d22c35faa7,d4d22c35faa7,8081,8081,Unchanged

@@ -1,0 +1,6 @@
+stage,added,changed,destroyed,observation
+Initial plan,4,0,0,Two Docker image resources and two Docker container resources planned
+First apply,4,0,0,All four Terraform resources created
+Repeated apply,0,0,0,No configuration changes required
+Port adjustment,,,,NGINX container replaced; Python container ID unchanged
+Final verification,,,,Both containers running and both HTTP services accessible
